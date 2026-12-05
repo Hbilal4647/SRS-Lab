@@ -1,1 +1,12 @@
-hello.puml  Notepad @startuml actor Student Student -> System : Login System --> Student : Welcome @enduml
+[DOCUMENT]
+TITLE: Hello UniRide
+
+[[SECTION]]
+TITLE: First Requirements
+
+[REQUIREMENT]
+UID: REQ-001
+TITLE: Book a Seat
+STATEMENT: The system shall let a student book a seat.
+
+[[/SECTION]]
