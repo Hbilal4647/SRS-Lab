@@ -1,4 +1,4 @@
-# UniRide – Project Scope
+# UniRide – Project Scope and boundaries
 
 ## In Scope
 
