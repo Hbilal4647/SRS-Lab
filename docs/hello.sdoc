@@ -6,7 +6,9 @@ TITLE: First Requirements
 
 [REQUIREMENT]
 UID: REQ-001
-TITLE: Book a Seat
-STATEMENT: The system shall let a student book a seat.
+TITLE: Student Seat Booking
+STATEMENT: >>>
+The system shall allow students to book a seat online.
+<<<
 
 [[/SECTION]]

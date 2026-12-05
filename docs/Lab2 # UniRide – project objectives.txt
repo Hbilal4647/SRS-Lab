@@ -1,0 +1,7 @@
+# UniRide – Project Objectives
+
+| Objective | Measure | Target |
+|---|---|---|
+| Faster seat registration | Staff hours spent registering seats at semester start | From about three working days to under one hour within one term |
+| Fewer fee disputes | Disputes the accounts office handles per month | At least 70% fewer within two terms |
+| Less overcrowding | Share of trips with more passengers than seats | Under 5% of trips within one term |
